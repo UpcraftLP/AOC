@@ -1,8 +1,6 @@
 use std::fs;
 
-use anyhow::Result;
-
-pub fn read_inputs(day: i8) -> Result<Vec<String>> {
+pub fn read_inputs(day: i8) -> rootcause::Result<Vec<String>> {
     let file_name = format!("day_{day:02}.txt");
     log::debug!("Reading {}", file_name);
     let content = fs::read_to_string(format!("./input/{file_name}"))?;
