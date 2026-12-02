@@ -16,6 +16,7 @@ pub(crate) fn run() -> rootcause::Result<()> {
         .take(3)
         .map(|(&&k, _)| k as u32)
         .product();
+
     println!("Day 1 Part 1: {result}");
 
     // ---------------------------------------
@@ -26,6 +27,7 @@ pub(crate) fn run() -> rootcause::Result<()> {
         .take(3)
         .map(|(&&k, _)| k as u32)
         .product();
+
     println!("Day 1 Part 2: {result}");
 
     Ok(())
